@@ -9,6 +9,48 @@
       "notices": [],
       "entries": [
         {
+          "id": "0b7f6f13c57f",
+          "url": "https://unsplash.com/photos/camera-monitor-and-microphone-setup-for-recording-JrhuWchYQOQ",
+          "title": "Detail .co / Unsplash",
+          "kind": "link",
+          "format": "Web",
+          "host": "unsplash.com",
+          "local": false,
+          "citations": [
+            {
+              "section": "Article",
+              "url": "/post/creator-economy-industry-report/",
+              "text": "Cover: podcast recording setup photographed in the Detail studio. Photo by Detail .co / Unsplash (published December 2, 2025), used under the Unsplash License . Cropped and resized for display. The photograph illustrates content production and does not depict the businesses discussed in this report.",
+              "notes": [
+                "Industry report · Version 2.0 · Published: 4 November 2026 · Research cutoff: 3 November 2026.",
+                "DEX Research. Research cutoff November 3, 2026. Global value-chain framework with U.S. and China cases. Quantitative observations primarily cover 2025, Q1 2026 and H1 2026; full-year 2026 advertising spending is a forecast. Four body sections are followed by a separate evidence appendix.",
+                "Central finding: a sustainable content business depends on repeatable audience value, realized receipts and full operating costs. Platform growth creates commercial opportunities, but creators still need to establish why customers keep paying and whether receipts cover production, selling and maintenance."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "899758642339",
+          "url": "https://unsplash.com/license",
+          "title": "Unsplash License",
+          "kind": "link",
+          "format": "Web",
+          "host": "unsplash.com",
+          "local": false,
+          "citations": [
+            {
+              "section": "Article",
+              "url": "/post/creator-economy-industry-report/",
+              "text": "Cover: podcast recording setup photographed in the Detail studio. Photo by Detail .co / Unsplash (published December 2, 2025), used under the Unsplash License . Cropped and resized for display. The photograph illustrates content production and does not depict the businesses discussed in this report.",
+              "notes": [
+                "Industry report · Version 2.0 · Published: 4 November 2026 · Research cutoff: 3 November 2026.",
+                "DEX Research. Research cutoff November 3, 2026. Global value-chain framework with U.S. and China cases. Quantitative observations primarily cover 2025, Q1 2026 and H1 2026; full-year 2026 advertising spending is a forecast. Four body sections are followed by a separate evidence appendix.",
+                "Central finding: a sustainable content business depends on repeatable audience value, realized receipts and full operating costs. Platform growth creates commercial opportunities, but creators still need to establish why customers keep paying and whether receipts cover production, selling and maintenance."
+              ]
+            }
+          ]
+        },
+        {
           "id": "7ec40c0ecc9f",
           "url": "/post/creator-economy-industry-report/assets/report-en.txt",
           "title": "English manuscript and evidence appendix",
@@ -23,7 +65,6 @@
               "text": "English manuscript and evidence appendix · Evidence records · Value-chain graphic",
               "notes": [
                 "Industry report · Version 2.0 · Published: 4 November 2026 · Research cutoff: 3 November 2026.",
-                "Cover: AI-generated concept illustration of a creator workspace. It is not a photograph or documentary evidence of a particular creator or business.",
                 "DEX Research. Research cutoff November 3, 2026. Global value-chain framework with U.S. and China cases. Quantitative observations primarily cover 2025, Q1 2026 and H1 2026; full-year 2026 advertising spending is a forecast. Four body sections are followed by a separate evidence appendix.",
                 "Central finding: a sustainable content business depends on repeatable audience value, realized receipts and full operating costs. Platform growth creates commercial opportunities, but creators still need to establish why customers keep paying and whether receipts cover production, selling and maintenance."
               ]
@@ -45,7 +86,6 @@
               "text": "English manuscript and evidence appendix · Evidence records · Value-chain graphic",
               "notes": [
                 "Industry report · Version 2.0 · Published: 4 November 2026 · Research cutoff: 3 November 2026.",
-                "Cover: AI-generated concept illustration of a creator workspace. It is not a photograph or documentary evidence of a particular creator or business.",
                 "DEX Research. Research cutoff November 3, 2026. Global value-chain framework with U.S. and China cases. Quantitative observations primarily cover 2025, Q1 2026 and H1 2026; full-year 2026 advertising spending is a forecast. Four body sections are followed by a separate evidence appendix.",
                 "Central finding: a sustainable content business depends on repeatable audience value, realized receipts and full operating costs. Platform growth creates commercial opportunities, but creators still need to establish why customers keep paying and whether receipts cover production, selling and maintenance."
               ]
@@ -30135,7 +30175,7 @@
   ],
   "counts": {
     "articles": 26,
-    "materials": 1121,
+    "materials": 1123,
     "files": 265,
     "hosted_files": 108
   }
