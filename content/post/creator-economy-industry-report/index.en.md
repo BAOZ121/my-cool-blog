@@ -6,8 +6,8 @@ lastmod: "2026-11-04"
 url: "/post/creator-economy-industry-report/"
 type: "post"
 layout: "single"
-image: "assets/cover-v2.webp"
-imageAlt: "An illustrated creator workspace with a microphone, camera, notebook and laptop on a navy background."
+image: "assets/cover-photo-detail.webp"
+imageAlt: "A camera, microphone and monitoring tablet in a podcast recording studio."
 industrialreport: true
 toc: true
 readingTime: true
@@ -21,7 +21,7 @@ evidencecutoff: "2026-11-03"
 
 <p class="research-preview-note">Industry report · Version 2.0 · Published: 4 November 2026 · Research cutoff: 3 November 2026.</p>
 
-<p class="research-figure-caption">Cover: AI-generated concept illustration of a creator workspace. It is not a photograph or documentary evidence of a particular creator or business.</p>
+<p class="research-figure-caption">Cover: podcast recording setup photographed in the Detail studio. Photo by <a href="https://unsplash.com/photos/camera-monitor-and-microphone-setup-for-recording-JrhuWchYQOQ">Detail .co / Unsplash</a> (published December 2, 2025), used under the <a href="https://unsplash.com/license">Unsplash License</a>. Cropped and resized for display. The photograph illustrates content production and does not depict the businesses discussed in this report.</p>
 
 <p class="research-downloads"><a href="assets/report-en.txt" download>English manuscript and evidence appendix</a> · <a href="assets/evidence-en.json" download>Evidence records</a> · <a href="assets/value-chain.svg" download>Value-chain graphic</a></p>
 
