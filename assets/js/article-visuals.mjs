@@ -163,7 +163,6 @@ export function pieOptions(data, { dark = false, compact = false, reducedMotion 
 
 const strings = {
   en: { loading: "Loading interactive graphic…", failed: "The interactive view is unavailable. The full information is shown below.", interact: "Enable pan & zoom", stop: "Stop pan & zoom", enter: "Fullscreen", exit: "Exit fullscreen", zoomIn: "Zoom in", zoomOut: "Zoom out", zoomLevel: "Zoom level", mapHint: "Use − / + for fine zoom, or Ctrl / ⌘ + scroll. Enable pan & zoom to drag or pinch. Keyboard: + / − to zoom, 0 to fit.", enabled: "Drag to move; scroll or pinch to zoom. Turn pan & zoom off to scroll the page. Keyboard: arrows to move, 0 to fit.", chartReady: "Select a segment for its reported share. Complete values are in the table below." },
-  zh: { loading: "正在加载交互图表…", failed: "交互视图暂不可用，完整内容已在下方展示。", interact: "开启拖动缩放", stop: "关闭拖动缩放", enter: "全屏查看", exit: "退出全屏", zoomIn: "放大", zoomOut: "缩小", zoomLevel: "缩放比例", mapHint: "使用 − / + 精细缩放，或按 Ctrl / ⌘ 滚动。开启拖动缩放后可拖动或双指缩放。键盘：+ / − 缩放，0 适应视图。", enabled: "拖动平移，滚动或双指缩放；关闭后可继续滑动页面。键盘：方向键平移，0 适应视图。", chartReady: "点击图块查看原始份额；完整数值见下方数据表。" },
 };
 
 function isDark() { return document.documentElement.dataset.scheme === "dark"; }
@@ -447,7 +446,7 @@ export async function initVisual(figure, stillRelevant = () => true) {
   const fallback = figure.querySelector(".visual-fallback");
   const status = figure.querySelector(".visual-status");
   const previousStatus = status?.textContent;
-  const labels = strings[document.documentElement.lang.startsWith("zh") ? "zh" : "en"];
+  const labels = strings.en;
   if (status) status.textContent = labels.loading;
   let restoreStage = () => {};
   try {

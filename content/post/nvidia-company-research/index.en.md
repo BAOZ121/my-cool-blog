@@ -7,7 +7,7 @@ image: "cover.webp"
 categories:
   - "Company Research"
 tags:
-  - "公司研究"
+  - "Company Research"
 dataDownload: "/post/nvidia-company-research/financial-data.csv"
 companyResearch: true
 entryBrand: "nvidia"

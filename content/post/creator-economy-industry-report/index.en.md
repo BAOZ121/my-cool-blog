@@ -707,7 +707,7 @@ evidencecutoff: "2026-11-03"
 
 <section class="research-evidence" id="source-E10" data-source-id="E10" aria-labelledby="heading-E10">
 <h3 id="heading-E10">[E10] CNNIC</h3>
-<p><a href="https://www.cnnic.net.cn/n4/2026/0304/c88-11549.html" target="_blank" rel="noopener">第57次中国互联网络发展状况统计报告 The 57th Statistical Report on Internet Development in China</a></p>
+<p><a href="https://www.cnnic.net.cn/n4/2026/0304/c88-11549.html" target="_blank" rel="noopener">The 57th Statistical Report on Internet Development in China</a></p>
 <p class="research-source-identity">Publication or update: 2026-02-05. Period or applicability: December 2025. Accessed: 2026-11-03.</p>
 <p>Location: Printed p. 23 Table 5; PDF index 29.</p>
 <p>Evidence type: Original statistical report read through a mirror.</p>
@@ -717,7 +717,7 @@ evidencecutoff: "2026-11-03"
 
 <section class="research-evidence" id="source-E11" data-source-id="E11" aria-labelledby="heading-E11">
 <h3 id="heading-E11">[E11] Cyberspace Administration of China</h3>
-<p><a href="https://www.cac.gov.cn/2023-07/10/c_1690638496047430.htm" target="_blank" rel="noopener">关于加强自媒体管理的通知 Notice on strengthening management of self-media</a></p>
+<p><a href="https://www.cac.gov.cn/2023-07/10/c_1690638496047430.htm" target="_blank" rel="noopener">Notice on strengthening management of self-media</a></p>
 <p class="research-source-identity">Publication or update: 2023-07-10 public release; document dated 2023-07-05. Period or applicability: Policy text read 2026-11-03. Accessed: 2026-11-03.</p>
 <p>Location: Items 2 3 8 9 and 11.</p>
 <p>Evidence type: Primary source.</p>
@@ -726,7 +726,7 @@ evidencecutoff: "2026-11-03"
 
 <section class="research-evidence" id="source-E12" data-source-id="E12" aria-labelledby="heading-E12">
 <h3 id="heading-E12">[E12] State Administration for Market Regulation</h3>
-<p><a href="https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d93a579afd45413e8576e4623fab348f.html" target="_blank" rel="noopener">互联网广告管理办法 Measures for the Administration of Internet Advertising</a></p>
+<p><a href="https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d93a579afd45413e8576e4623fab348f.html" target="_blank" rel="noopener">Measures for the Administration of Internet Advertising</a></p>
 <p class="research-source-identity">Publication or update: Promulgated 2023-02-25; effective 2023-05-01. Period or applicability: Rules read 2026-11-03. Accessed: 2026-11-03.</p>
 <p>Location: Order 72 Articles 2 4 9 14 and 18.</p>
 <p>Evidence type: Primary source.</p>
@@ -735,7 +735,7 @@ evidencecutoff: "2026-11-03"
 
 <section class="research-evidence" id="source-E13" data-source-id="E13" aria-labelledby="heading-E13">
 <h3 id="heading-E13">[E13] CAC and three other authorities</h3>
-<p><a href="https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm" target="_blank" rel="noopener">人工智能生成合成内容标识办法 Measures for Labeling AI Generated Synthetic Content</a></p>
+<p><a href="https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm" target="_blank" rel="noopener">Measures for Labeling AI Generated Synthetic Content</a></p>
 <p class="research-source-identity">Publication or update: Released 2025-03-14; document dated 2025-03-07. Period or applicability: Effective 2025-09-01. Accessed: 2026-11-03.</p>
 <p>Location: Articles 2 4 5 6 10 and 14.</p>
 <p>Evidence type: Primary source.</p>
@@ -807,7 +807,7 @@ evidencecutoff: "2026-11-03"
 
 <section class="research-evidence" id="source-E21" data-source-id="E21" aria-labelledby="heading-E21">
 <h3 id="heading-E21">[E21] Ocean Engine / Xingtu</h3>
-<p><a href="https://www.xingtu.cn/" target="_blank" rel="noopener">巨量星图 抖音营销 达人变现 星图营销服务平台 Douyin Xingtu creator marketing services</a></p>
+<p><a href="https://www.xingtu.cn/" target="_blank" rel="noopener">Douyin Xingtu creator marketing services</a></p>
 <p class="research-source-identity">Publication or update: Undated product page. Period or applicability: Read 2026-11-03. Accessed: 2026-11-03.</p>
 <p>Location: Brand creator and MCN services; measurement description.</p>
 <p>Evidence type: Primary source.</p>
@@ -816,7 +816,7 @@ evidencecutoff: "2026-11-03"
 
 <section class="research-evidence" id="source-E22" data-source-id="E22" aria-labelledby="heading-E22">
 <h3 id="heading-E22">[E22] Xiaohongshu</h3>
-<p><a href="https://pgy.xiaohongshu.com/" target="_blank" rel="noopener">小红书蒲公英 好产品种草第一站 Xiaohongshu Pugongying creator partnerships</a></p>
+<p><a href="https://pgy.xiaohongshu.com/" target="_blank" rel="noopener">Xiaohongshu Pugongying creator partnerships</a></p>
 <p class="research-source-identity">Publication or update: Undated product page. Period or applicability: Read 2026-11-03. Accessed: 2026-11-03.</p>
 <p>Location: Official homepage introduction; collaboration and live-streaming modules.</p>
 <p>Evidence type: Primary source.</p>
@@ -825,7 +825,7 @@ evidencecutoff: "2026-11-03"
 
 <section class="research-evidence" id="source-E23" data-source-id="E23" aria-labelledby="heading-E23">
 <h3 id="heading-E23">[E23] Tencent</h3>
-<p><a href="https://www.tencent.com/zh-cn/products/official-accounts/" target="_blank" rel="noopener">公众号 Official Accounts and 视频号 Channels</a></p>
+<p><a href="https://www.tencent.com/zh-cn/products/official-accounts/" target="_blank" rel="noopener">Official Accounts and Channels</a></p>
 <p class="research-source-identity">Publication or update: Undated product pages. Period or applicability: Read 2026-11-03. Accessed: 2026-11-03.</p>
 <p>Location: Product introductions.</p>
 <p>Evidence type: Primary source.</p>
@@ -971,7 +971,7 @@ evidencecutoff: "2026-11-03"
 
 <section class="research-evidence" id="source-E46" data-source-id="E46" aria-labelledby="heading-E46">
 <h3 id="heading-E46">[E46] Cyberspace Administration of China</h3>
-<p><a href="https://www.cac.gov.cn/2026-04/28/c_1779119736411711.htm" target="_blank" rel="noopener">网信部门依法查处剪映App等生成合成内容标识违法问题网站平台 AI content labeling enforcement against Jianying and other platforms</a></p>
+<p><a href="https://www.cac.gov.cn/2026-04/28/c_1779119736411711.htm" target="_blank" rel="noopener">AI content labeling enforcement against Jianying and other platforms</a></p>
 <p class="research-source-identity">Publication or update: 2026-04-28. Period or applicability: Enforcement notice published 2026-04-28. Accessed: 2026-11-03.</p>
 <p>Location: First substantive paragraph.</p>
 <p>Evidence type: Primary source.</p>

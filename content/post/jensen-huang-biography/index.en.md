@@ -9,9 +9,9 @@ biography: true
 entryTheme: "nvidia"
 entryImage: "loading-card.jpg"
 categories:
-  - "个人传记"
+  - "Biography"
 tags:
-  - "个人传记"
+  - "Biography"
 draft: false
 ---
 

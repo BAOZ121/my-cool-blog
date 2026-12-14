@@ -265,7 +265,7 @@ evidencecutoff: "2026-10-27"
 
 <p><strong>Original sources:</strong> <a href="https://en.cmoc.com/html/Business/China-Mo-W/" target="_blank" rel="noopener">Original source</a></p></section>
 
-<section class="research-evidence" id="source-E07" data-source-id="E07" aria-labelledby="heading-E07"><h3 id="heading-E07">[E07] 厦钨简介 — Xiamen Tungsten corporate introduction</h3>
+<section class="research-evidence" id="source-E07" data-source-id="E07" aria-labelledby="heading-E07"><h3 id="heading-E07">[E07] Xiamen Tungsten corporate introduction</h3>
 
 <p><strong>Publisher:</strong> Xiamen Tungsten</p>
 
@@ -393,7 +393,7 @@ evidencecutoff: "2026-10-27"
 
 <p><strong>Original sources:</strong> <a href="https://www.umicore.de/en/media/full-year-results-2025/" target="_blank" rel="noopener">Original source</a></p></section>
 
-<section class="research-evidence" id="source-E15" data-source-id="E15" aria-labelledby="heading-E15"><h3 id="heading-E15">[E15] 商务部 海关总署公告2023年第23号 — Ga and Ge export controls</h3>
+<section class="research-evidence" id="source-E15" data-source-id="E15" aria-labelledby="heading-E15"><h3 id="heading-E15">[E15] MOFCOM and China Customs Announcement No. 23 of 2023 — Gallium and germanium export controls</h3>
 
 <p><strong>Publisher:</strong> MOFCOM and GACC</p>
 
@@ -409,7 +409,7 @@ evidencecutoff: "2026-10-27"
 
 <p><strong>Original sources:</strong> <a href="https://www.mofcom.gov.cn/zcfb/dwmygl/art/2023/art_52b9a321087f402bb3d310d18b07967e.html" target="_blank" rel="noopener">Original source</a></p></section>
 
-<section class="research-evidence" id="source-E16" data-source-id="E16" aria-labelledby="heading-E16"><h3 id="heading-E16">[E16] 商务部 海关总署公告2024年第33号 — Antimony-related export controls</h3>
+<section class="research-evidence" id="source-E16" data-source-id="E16" aria-labelledby="heading-E16"><h3 id="heading-E16">[E16] MOFCOM and China Customs Announcement No. 33 of 2024 — Antimony-related export controls</h3>
 
 <p><strong>Publisher:</strong> MOFCOM and GACC</p>
 
@@ -425,7 +425,7 @@ evidencecutoff: "2026-10-27"
 
 <p><strong>Original sources:</strong> <a href="https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_a4711acb06364199a3c5a06d7f2be6d8.html" target="_blank" rel="noopener">Original source</a></p></section>
 
-<section class="research-evidence" id="source-E17" data-source-id="E17" aria-labelledby="heading-E17"><h3 id="heading-E17">[E17] 商务部 海关总署公告2025年第10号 — W Te Bi Mo In related items</h3>
+<section class="research-evidence" id="source-E17" data-source-id="E17" aria-labelledby="heading-E17"><h3 id="heading-E17">[E17] MOFCOM and China Customs Announcement No. 10 of 2025 — Tungsten, tellurium, bismuth, molybdenum and indium export controls</h3>
 
 <p><strong>Publisher:</strong> MOFCOM and GACC</p>
 
@@ -441,7 +441,7 @@ evidencecutoff: "2026-10-27"
 
 <p><strong>Original sources:</strong> <a href="https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_e623090907fc4e1092f0a4db72f57b95.html" target="_blank" rel="noopener">Original source</a></p></section>
 
-<section class="research-evidence" id="source-E18" data-source-id="E18" aria-labelledby="heading-E18"><h3 id="heading-E18">[E18] 商务部公告2025年第72号及2024年第46号 — Suspension and underlying US-specific provisions</h3>
+<section class="research-evidence" id="source-E18" data-source-id="E18" aria-labelledby="heading-E18"><h3 id="heading-E18">[E18] MOFCOM Announcement No. 72 of 2025 and No. 46 of 2024 — Suspension and underlying US-specific provisions</h3>
 
 <p><strong>Publisher:</strong> MOFCOM</p>
 
@@ -521,7 +521,7 @@ evidencecutoff: "2026-10-27"
 
 <p><strong>Original sources:</strong> <a href="https://mmta.co.uk/minor-metals/" target="_blank" rel="noopener">Original source</a></p></section>
 
-<section class="research-evidence" id="source-E23" data-source-id="E23" aria-labelledby="heading-E23"><h3 id="heading-E23">[E23] 商务部公告2026年第26号 — Reporting of strategic-mineral export-control violations</h3>
+<section class="research-evidence" id="source-E23" data-source-id="E23" aria-labelledby="heading-E23"><h3 id="heading-E23">[E23] MOFCOM Announcement No. 26 of 2026 — Reporting of strategic-mineral export-control violations</h3>
 
 <p><strong>Publisher:</strong> MOFCOM</p>
 

@@ -543,7 +543,7 @@ evidencecutoff: "2026-10-21"
 
 <section class="research-evidence" id="source-C02" aria-labelledby="heading-C02"><h3 id="heading-C02">[C02] Investor relations activity record 2023-006</h3>
 
-<p><strong>Publisher:</strong> Sunresin / 蓝晓科技</p>
+<p><strong>Publisher:</strong> Sunresin</p>
 
 <p><strong>Date:</strong> 2023-11-16 (document date; URL uploaded January 2024)</p>
 
@@ -623,7 +623,7 @@ evidencecutoff: "2026-10-21"
 
 <section class="research-evidence" id="source-C06" aria-labelledby="heading-C06"><h3 id="heading-C06">[C06] 2026 interim report</h3>
 
-<p><strong>Publisher:</strong> WuXi AppTec / WuXi TIDES / 药明康德</p>
+<p><strong>Publisher:</strong> WuXi AppTec / WuXi TIDES</p>
 
 <p><strong>Date:</strong> 2026-08-04 filing; period ended 2026-06-30</p>
 
@@ -643,7 +643,7 @@ evidencecutoff: "2026-10-21"
 
 <section class="research-evidence" id="source-C09" aria-labelledby="heading-C09"><h3 id="heading-C09">[C09] 2026 interim report</h3>
 
-<p><strong>Publisher:</strong> Asymchem / 凯莱英</p>
+<p><strong>Publisher:</strong> Asymchem</p>
 
 <p><strong>Date:</strong> 2026-08-25 filing; period ended 2026-06-30</p>
 
@@ -663,7 +663,7 @@ evidencecutoff: "2026-10-21"
 
 <section class="research-evidence" id="source-C10" aria-labelledby="heading-C10"><h3 id="heading-C10">[C10] Hybio Wuhan Partners with GenTech to Forge New Paths in Peptide Industry Waste Liquid Resource Recovery</h3>
 
-<p><strong>Publisher:</strong> Hybio / 翰宇药业</p>
+<p><strong>Publisher:</strong> Hybio</p>
 
 <p><strong>Date:</strong> 2026-04-25</p>
 
@@ -683,7 +683,7 @@ evidencecutoff: "2026-10-21"
 
 <section class="research-evidence" id="source-C11" aria-labelledby="heading-C11"><h3 id="heading-C11">[C11] Commercial Supply and Peptide CDMO services</h3>
 
-<p><strong>Publisher:</strong> Sinopep-Allsino / 江苏诺泰澳赛诺生物制药股份有限公司 (688076)</p>
+<p><strong>Publisher:</strong> Sinopep-Allsino (688076)</p>
 
 <p><strong>Date:</strong> Undated live corporate page; accessed 2026-10-21</p>
 

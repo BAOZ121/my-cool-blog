@@ -290,7 +290,7 @@ evidencecutoff: "2026-10-26"
 
 <p><strong>Original sources:</strong> <a href="https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet" target="_blank" rel="noopener">Original source</a> · <a href="https://www.cms.gov/files/zip/nhe-tables.zip" target="_blank" rel="noopener">Publisher download</a></p></section>
 
-<section class="research-evidence" id="source-E06" data-source-id="E06" aria-labelledby="heading-E06"><h3 id="heading-E06">[E06] 2025年我国卫生健康事业发展统计公报 China Health Statistics Bulletin 2025</h3>
+<section class="research-evidence" id="source-E06" data-source-id="E06" aria-labelledby="heading-E06"><h3 id="heading-E06">[E06] China Health Statistics Bulletin 2025</h3>
 
 <p><strong>Publisher:</strong> National Health Commission of China; official PDF hosted by Shanxi Health Commission</p>
 
@@ -630,7 +630,7 @@ evidencecutoff: "2026-10-26"
 
 <p><strong>Original sources:</strong> <a href="https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare" target="_blank" rel="noopener">Original source</a></p></section>
 
-<section class="research-evidence" id="source-E23" data-source-id="E23" aria-labelledby="heading-E23"><h3 id="heading-E23">[E23] 国家医保局按病种付费3.0版分组方案新闻发布会实录 Official press conference on DRG DIP version 3.0</h3>
+<section class="research-evidence" id="source-E23" data-source-id="E23" aria-labelledby="heading-E23"><h3 id="heading-E23">[E23] Official press conference on DRG DIP version 3.0</h3>
 
 <p><strong>Publisher:</strong> National Healthcare Security Administration of China</p>
 

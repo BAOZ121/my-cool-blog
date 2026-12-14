@@ -1,5 +1,5 @@
 ---
-title: "个人传记"
+title: "Biography"
 url: "/tags/biography/"
 slug: "biography"
 description: "Documented lives, education, careers and public records."

@@ -246,7 +246,7 @@ evidencecutoff: "2026-10-28"
 <p><a href="https://www.csrc.gov.cn/csrc/c100028/c7605669/content.shtml" target="_blank" rel="noopener">CSRC announcement introducing a commercial real estate REIT pilot</a></p>
 <p class="research-source-identity">Publication: 2025-12-31. Period: Announced effective 2025-12-31. Read: 28 October 2026.</p>
 <p>Location: Opening and paragraph summarizing the eight provisions.</p>
-<p>Dated introduction of the pilot and active operating-management responsibility. This report does not assert that every asset qualifies or review every subsequent implementing rule. Official Chinese title: 中国证监会关于推出商业不动产投资信托基金试点的公告.</p></section>
+<p>Dated introduction of the pilot and active operating-management responsibility. This report does not assert that every asset qualifies or review every subsequent implementing rule. Official title in translation: China Securities Regulatory Commission Announcement on Launching the Commercial Real Estate Investment Trust Pilot.</p></section>
 
 <section class="research-evidence" id="source-E18" aria-labelledby="heading-E18">
 <h3 id="heading-E18">[E18] Nareit</h3>

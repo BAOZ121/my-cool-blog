@@ -17,7 +17,7 @@ entryPreview: true
 homeCard: false
 homeFeed: true
 categories:
-  - "个人传记"
+  - "Biography"
 categoryLabel: "Personal Biography · Test"
 testpage: true
 toc: true
