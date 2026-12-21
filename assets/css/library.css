@@ -47,3 +47,22 @@
   .library-nav__home { width: 100%; }
   .library-nav__links { gap: 0 18px; }
 }
+
+/* Library exhibit, loaded only on entry. */
+.library-category--factory { position: relative; }
+.library-factory-preview {
+  display: inline-flex; align-items: center; padding: 4px 9px; border-radius: 6px;
+  color: var(--accent-color); background: var(--card-background-selected);
+  font-size: 1.2rem; font-weight: 700; line-height: 1.3;
+  border: 1px solid var(--card-separator-color);
+}
+.library-category--factory .library-factory-preview { position: absolute; top: 26px; right: 26px; }
+html:has(#factory-dialog[open]) { overflow: hidden; }
+#factory-dialog {
+  position: fixed; inset: 0; margin: 0; padding: 0; border: 0;
+  width: 100%; height: 100%; max-width: none; max-height: none;
+  background: var(--body-background); color: var(--card-text-color-main);
+}
+#factory-dialog::backdrop { background: var(--body-background); }
+.factory-screen, .factory-screen iframe { width: 100%; height: 100%; display: block; border: 0; }
+.factory-screen > a { display: inline-block; padding: 20px; color: var(--accent-color); }

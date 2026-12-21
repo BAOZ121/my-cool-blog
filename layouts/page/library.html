@@ -20,7 +20,20 @@
             <span class="library-category__action">Browse <span aria-hidden="true">→</span></span>
         </a>
         {{ end }}
+        <a class="library-category library-category--factory" href="#factory-tour" aria-haspopup="dialog" aria-controls="factory-dialog">
+            <span class="library-category__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/>
+                </svg>
+            </span>
+            <span class="library-factory-preview">Preview</span>
+            <h2>3D Factory Tour</h2>
+            <p>Follow a steel coil through stamping, welding and assembly. See how a car takes shape.</p>
+            <span class="library-category__meta">8 stages · 40 steps · 4 min</span>
+            <span class="library-category__action">Enter exhibit <span aria-hidden="true">→</span></span>
+        </a>
     </section>
 </article>
+{{ partial "library/factory.html" . }}
 {{ partialCached "footer/footer" . }}
 {{ end }}

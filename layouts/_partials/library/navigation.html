@@ -5,5 +5,6 @@
         {{- range partial "library/categories.html" . -}}
         <li><a href="{{ .url | relURL }}"{{ if eq $current (.url | relURL) }} aria-current="page"{{ end }}>{{ .name }}</a></li>
         {{- end -}}
+        {{ if eq .Layout "library" }}<li><a href="#factory-tour" aria-haspopup="dialog" aria-controls="factory-dialog">3D Factory Tour <span class="library-factory-preview">Preview</span></a></li>{{ end }}
     </ul>
 </nav>

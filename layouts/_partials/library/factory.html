@@ -1,0 +1,134 @@
+<dialog id="factory-dialog" aria-label="3D Factory Tour">
+    <div class="factory-screen"></div>
+</dialog>
+<template id="factory-document">
+  <header class="mast"><div class="mast-inner">
+    <button type="button" id="returnToLibrary" aria-label="Back to Library" title="Back to Library">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+      Library
+    </button>
+    <div class="identity"><strong>DEX</strong><span>From Steel Coil to Car</span></div>
+    <div class="theme-switch" role="group" aria-label="Color theme"></div>
+  </div></header>
+  <main>
+    <div class="intro">
+      <div><p class="section-name">3D Factory Tour · Preview</p><h1 id="stationTitle"></h1></div>
+      <nav id="stationTimeline" aria-label="Production timeline"></nav>
+    </div>
+    <div class="workspace">
+      <section class="viewer" aria-labelledby="stepTitle">
+        <div class="frame" id="cameraGrid" role="group" aria-label="Three synchronized views">
+          <div class="camera-pane is-main" data-camera="3d" role="group" aria-label="Workshop">
+            <div class="camera-head">
+              <span class="camera-title">Workshop</span>
+              <span class="main-tag">Main</span>
+              <div id="viewTools" class="view-tools">
+                <div class="camera-row" id="cameraRow">
+                  <label><span class="view-label">View</span> <select aria-label="Main camera angle" id="cameraPreset">
+                    <option value="iso">Angled</option><option value="front">Front</option><option value="back">Rear</option>
+                    <option value="left">Left</option><option value="right">Right</option><option value="top">Top</option><option value="bottom">Bottom</option>
+                    <option value="custom" disabled>Free view</option>
+                  </select></label>
+                  <div class="zoom-group" aria-label="Model zoom"><button type="button" id="smaller" aria-label="Zoom out">−</button><output id="zoomLevel">100%</output><button type="button" id="larger" aria-label="Zoom in">＋</button></div>
+                  <button type="button" id="resetCamera">Reset</button>
+                </div>
+                <div class="canvas-tools" id="sectionTools" hidden><button id="zoom" type="button" aria-pressed="false">Zoom in</button></div>
+                <button id="equipmentToggle" type="button" aria-controls="equipmentOverlay" aria-pressed="false" title="Show labels">
+                  <svg width="17" height="17" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M1.5 11Q11-3 20.5 11Q11 25 1.5 11Z"/><circle cx="11" cy="11" r="3"/>
+                  </svg>
+                  <span>Show labels</span>
+                </button>
+                <button id="focusView" type="button" aria-pressed="false" aria-label="Expand" title="Expand">
+                  <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path class="expand" d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/>
+                    <path class="collapse" d="M8 3v5H3m14 0h-5V3M3 12h5v5m4 0v-5h5"/>
+                  </svg>
+                  <span>Expand</span>
+                </button>
+              </div>
+            </div>
+            <div class="pane-image">
+              <canvas id="orbitCanvas" width="900" height="440" tabindex="0" role="img" aria-describedby="orbitHint observation"></canvas>
+              <div id="equipmentOverlay">
+                <div id="equipmentLabels" hidden>
+                  <svg id="equipmentLines" aria-hidden="true"></svg>
+                  <div id="equipmentList" role="group" aria-label="Choose equipment to inspect"></div>
+                </div>
+                <button id="backToShop" type="button" hidden>← Workshop view</button>
+                <div id="equipmentPin" hidden role="status"><strong></strong><span></span></div>
+              </div>
+            </div>
+            <button id="mode3d" class="promote" type="button" aria-label="Make Workshop the main view" hidden><span>Enlarge</span><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 3H3v4.5M12.5 17H17v-4.5M3 3l5.5 5.5m3 3L17 17"/></svg></button>
+          </div>
+          <div class="camera-pane" data-camera="detail" role="group" aria-label="Close-up">
+            <div class="camera-head">
+              <span class="camera-title">Close-up</span>
+              <span class="main-tag">Main</span>
+            </div>
+            <div class="pane-image">
+              <canvas id="detailCanvas" width="900" height="440" tabindex="-1" role="img" aria-describedby="orbitHint observation"></canvas>
+            </div>
+            <button id="modeDetail" class="promote" type="button" aria-label="Make Close-up the main view"><span>Enlarge</span><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 3H3v4.5M12.5 17H17v-4.5M3 3l5.5 5.5m3 3L17 17"/></svg></button>
+          </div>
+          <div class="camera-pane" data-camera="2d" role="group" aria-label="Cross-section">
+            <div class="camera-head">
+              <span class="camera-title">Cross-section</span>
+              <span class="main-tag">Main</span>
+            </div>
+            <div class="pane-image">
+              <canvas id="drawing" width="900" height="440" tabindex="-1" role="img" aria-describedby="panHint observation"></canvas>
+            </div>
+            <button id="mode2d" class="promote" type="button" aria-label="Make Cross-section the main view"><span>Enlarge</span><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 3H3v4.5M12.5 17H17v-4.5M3 3l5.5 5.5m3 3L17 17"/></svg></button>
+          </div>
+        </div>
+        <div class="transport">
+          <button id="play" class="primary" type="button"><span class="play-glyph" aria-hidden="true"></span><span id="playText">Play</span></button>
+          <button id="restart" type="button">Restart</button>
+          <button id="slow" type="button" aria-label="Half speed" title="Half speed" aria-pressed="false">0.5×</button>
+          <label class="play-scope">Play range <select id="playScope">
+            <option value="tour">Full tour</option><option value="station">Stage</option><option value="step">Step</option>
+          </select></label>
+          <div class="scrubber"><input id="progress" type="range" min="0" max="1000" value="0" aria-label="Full tour progress"><output id="clock" for="progress"></output></div>
+        </div>
+        <div class="caption">
+          <div class="step-heading"><p id="stepCount" class="counter"></p><h2 id="stepTitle"></h2></div>
+          <p id="observation"></p>
+          <span id="orbitHint"><span class="mouse-help">Drag to rotate · Scroll to zoom · Shift + drag to pan</span><span class="touch-help">Drag to rotate · Pinch to zoom · Use two fingers to pan</span></span>
+          <span id="panHint" hidden>Zoom in and drag to pan</span>
+        </div>
+      </section>
+      <aside>
+        <section class="step-section"><h2>Step by step</h2><nav id="steps" aria-label="Steps in this stage"></nav></section>
+        <small class="equipment-note">Equipment layouts and timings are illustrative.</small>
+        <button type="button" id="readLink" aria-haspopup="dialog">Sources</button>
+      </aside>
+    </div>
+  </main>
+  <dialog id="sources" aria-labelledby="sourceTitle">
+    <form method="dialog"><button type="submit" aria-label="Close sources" autofocus>×</button></form>
+    <p class="section-name">Sources</p>
+    <h2 id="sourceTitle"></h2>
+    <p>The manufacturing stages draw on Toyota’s Kentucky plant and general process guides. The steel mill, shipping operations and parts center are separate examples. The tour does not establish a supplier relationship or a single documented route.</p>
+    <ul id="sourceList"></ul>
+  </dialog>
+  <script src="/exhibits/auto/theme.js"></script>
+  <script src="/exhibits/auto/tour-data.js"></script>
+  <script src="/exhibits/auto/drawing.js"></script>
+  <script src="/exhibits/auto/forming.js"></script>
+  <script src="/exhibits/auto/finishing.js"></script>
+  <script src="/exhibits/auto/logistics.js"></script>
+  <script src="/exhibits/auto/geometry.js"></script>
+  <script src="/exhibits/auto/forming-3d.js"></script>
+  <script src="/exhibits/auto/finishing-3d.js"></script>
+  <script src="/exhibits/auto/logistics-3d.js"></script>
+  <script src="/exhibits/auto/workshop.js"></script>
+  <script src="/exhibits/auto/workshop-forming.js"></script>
+  <script src="/exhibits/auto/workshop-finishing.js"></script>
+  <script src="/exhibits/auto/workshop-logistics.js"></script>
+  <script src="/exhibits/auto/equipment.js"></script>
+  <script src="/exhibits/auto/orbit.js"></script>
+  <script src="/exhibits/auto/timeline.js"></script>
+  <script src="/exhibits/auto/player.js"></script>
+</template>
+<script defer src="/exhibits/auto/launch.js"></script>
