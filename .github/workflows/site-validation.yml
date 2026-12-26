@@ -39,17 +39,17 @@ jobs:
         run: node --test tests/article-visuals.test.mjs tests/article-reading-history.test.mjs tests/glp1-preview.test.mjs tests/healthcare-publication.test.mjs
       - name: Test contact submission safeguards
         run: node --test tests/contact.test.mjs
-      - name: Test Evidence Library search and source extraction
-        run: |
-          node --test tests/evidence-library.test.mjs
-          python3 -m unittest discover -s tests -p 'test_evidence_library.py'
       - name: Install pinned build tools and self-hosted community SDK
         run: |
           npm ci --ignore-scripts
           npm ci --prefix backend --ignore-scripts
           npm run build:community
-      - name: Build production HTML without warnings
-        run: hugo --environment production --minify --panicOnWarning
+      - name: Build production HTML and refresh Evidence Library
+        run: sh scripts/build_site.sh --panicOnWarning
+      - name: Test Evidence Library search and source extraction
+        run: |
+          node --test tests/evidence-library.test.mjs
+          python3 -m unittest discover -s tests -p 'test_evidence_library.py'
       - name: Verify Lisa Su normal homepage ordering
         run: node --test tests/lisa-su-home-feed.test.mjs
       - name: Verify minor metals publication and discovery
