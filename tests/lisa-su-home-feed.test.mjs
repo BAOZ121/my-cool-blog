@@ -36,7 +36,7 @@ test('built homepage pagination contains Lisa Su exactly once in descending actu
   assert.equal(cards[lisa].date, '2026-10-13T17:00:00+08:00');
   assert.ok(cards.findIndex(c => c.url === '/post/nuclear-equipment-services/') < lisa);
   assert.ok(cards.findIndex(c => c.url === '/post/amd-company-research/') > lisa);
-  assert.ok(read('public/index.html').includes('如果您觉得对您有帮助，请支持我。'));
+  assert.ok(read('public/index.html').includes('If you find this research useful, please consider supporting it.'));
   assert.ok(read('public/about/index.html').includes('/support/'));
   assert.ok(read('public/support/index.html').includes('data-dex-paypal-support'));
   console.log(`Lisa Su: ${cards[lisa].file}, overall position ${lisa+1}, date ${cards[lisa].date}`);
