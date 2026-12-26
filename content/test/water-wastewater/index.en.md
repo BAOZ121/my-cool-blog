@@ -14,9 +14,14 @@ outputs: [HTML]
 homeFeed: false
 ---
 
-## Water & Wastewater Services
-Industry research | Global | 26 December 2026 | Review draft
-From essential infrastructure to investable cash flows
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-label="Illustration of water flowing through treatment infrastructure" style="display:block;width:100%;height:auto;border-radius:12px"><rect width="1000" height="320" rx="12" fill="#0b273b"/><circle cx="790" cy="80" r="116" fill="#153f55"/><path d="M0 251 C165 203 275 300 440 243 S736 200 1000 245 V320 H0Z" fill="#155b70"/><path d="M0 276 C190 235 295 325 480 269 S800 236 1000 272 V320 H0Z" fill="#21849a"/><path d="M0 296 C210 264 330 336 520 296 S820 267 1000 294" fill="none" stroke="#81d5dd" stroke-width="3" opacity=".7"/><g fill="none" stroke="#b6e3e7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M590 238 V155 H673 V238 M605 155 V130 H658 V155 M691 237 V184 H746 V237 M760 236 V112 H816 V236 M755 112 Q788 76 821 112 M838 236 V169 H905 V236"/><path d="M605 188 H657 M605 207 H657 M777 149 H799 M777 173 H799 M855 190 H888 M855 209 H888"/><path d="M673 211 H691 M746 211 H760 M816 211 H838"/></g><text x="55" y="94" fill="#8ed4dc" font-family="sans-serif" font-size="18" letter-spacing="4">INDUSTRY BRIEF</text><text x="55" y="144" fill="#f1f7f7" font-family="sans-serif" font-size="34" font-weight="600">Essential infrastructure</text><text x="55" y="179" fill="#c7e3e5" font-family="sans-serif" font-size="20">Water  /  Wastewater</text></svg>
+
+**Industry Brief** | Global | Review draft
+
+*From essential infrastructure to investable cash flows*
+
+**Draft date:** 26 December 2026
+
 ## At a glance
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" role="img" aria-label="Mind map of the water and wastewater system" style="width:100%;height:auto"><rect width="800" height="370" rx="18" fill="#eef6fa"/><g stroke="#84a6b9" stroke-width="3" fill="none"><path d="M320 166 L235 101 M320 196 L235 255 M480 166 L565 101 M480 196 L565 255 M400 222 L400 286"/></g><g fill="#fff" stroke="#c8dce6" stroke-width="2"><rect x="30" y="70" width="205" height="62" rx="12"/><rect x="30" y="224" width="205" height="62" rx="12"/><rect x="565" y="70" width="205" height="62" rx="12"/><rect x="565" y="224" width="205" height="62" rx="12"/><rect x="297" y="286" width="206" height="62" rx="12"/></g><rect x="320" y="141" width="160" height="81" rx="16" fill="#0e7490"/><g font-family="Arial,sans-serif" text-anchor="middle" fill="#173649"><text x="132" y="96" font-size="17" font-weight="bold">Sources</text><text x="132" y="116" font-size="14">Catchments and supply</text><text x="132" y="250" font-size="17" font-weight="bold">Treatment</text><text x="132" y="270" font-size="14">Technology and services</text><text x="667" y="96" font-size="17" font-weight="bold">Networks</text><text x="667" y="116" font-size="14">Pipes, pumps and meters</text><text x="667" y="250" font-size="17" font-weight="bold">Customers</text><text x="667" y="270" font-size="14">Collection and reuse</text><text x="400" y="312" font-size="17" font-weight="bold">Enablers</text><text x="400" y="332" font-size="14">Finance and regulation</text></g><g font-family="Arial,sans-serif" text-anchor="middle" fill="#fff"><text x="400" y="175" font-size="18" font-weight="bold">Water and</text><text x="400" y="198" font-size="18" font-weight="bold">wastewater</text></g></svg>
@@ -30,10 +35,12 @@ Conceptual system map: physical services are linked to financing and regulation;
 Clockwise from the top: teal, blue, purple, green, in the order listed below.
 
 
-- Water Infrastructure: US$2,636m (29.2%)
-- Applied Water: US$1,849m (20.5%)
-- Measurement and Control Solutions: US$2,086m (23.1%)
-- Water Solutions and Services: US$2,464m (27.3%)
+| Segment (chart color) | Revenue (US$m) | Mix |
+| :-- | --: | --: |
+| Water Infrastructure (teal) | 2,636 | 29.2% |
+| Applied Water (blue) | 1,849 | 20.5% |
+| Measurement and Control Solutions (purple) | 2,086 | 23.1% |
+| Water Solutions and Services (green) | 2,464 | 27.3% |
 
 Total: US$9,035m. Percentages are calculated from reported segment revenue and rounded; this is one company's mix, not industry market share. [Source: Xylem FY2025 results](https://www.xylem.com/en-029/about-xylem/newsroom/press-releases/xylem-reports-fourth-quarter-and-full-year-2025-results/).
 
@@ -105,7 +112,7 @@ For an operator: map contract term, counterparty credit, price indexation, volum
 
 Watch for optimistic proxies: an unserved population is not a customer list; a project announcement is not an award; an award is not collected cash; and a company's total revenue is not necessarily water revenue. A strong investment thesis must identify the payer, contract, margin, capital required and downside allocation.
 
-## Conclusion
+## Core thesis
 Water and wastewater are indispensable, locally embedded services with a long runway of renewal and access needs. The opportunity is real but uneven. A disciplined analysis moves from physical need to an identifiable funded project, then from the contract to sustainable cash flow. Distinguishing utility ownership, operating services and equipment supply is the starting point for comparing risk and return.
 
 ## Extended industry analysis: from physical need to cash flow
@@ -186,11 +193,19 @@ Source [6]: World Bank, Funding a Water-Secure Future: An Assessment of Global P
 Source [7]: European Commission, New rules for more thorough and cost-effective urban wastewater management enter into force, 20 December 2024: https://environment.ec.europa.eu/news/new-rules-urban-wastewater-management-set-enter-force-2024-12-20_en . Verify the directive and national implementation before applying its requirements to a particular plant.
 
 
+## Conclusion
+
+Essential demand does not automatically become investable revenue. Assess each opportunity through the payer, approved funding, procurement, delivery and cash collection. Utility ownership, operating services and equipment supply carry different risks; company revenue and public spending figures have different boundaries and must not be combined into a market-share estimate.
+
 ## Sources and scope
 - [1]WHO/UNICEF Joint Monitoring Programme, Progress on household drinking water, sanitation and hygiene 2000-2024, 2025 update. https://data.unicef.org/resources/jmp-report-2025/  Global service coverage and numbers without safely managed services; estimates for 2024.
 - [2]World Bank, Water Security Financing Report 2024. https://www.worldbank.org/en/topic/water/publication/water-security-financing-report-2024  MDB water-related financing approvals in 2024; approvals are not disbursements or market revenue.
-- [3]Xylem, full-year 2025 results, company news release dated 10 February 2026, xylem.com. Revenue and growth are company-wide reported and organic measures, not industry totals.
+- [3]Xylem, full-year 2025 results, company news release dated 10 February 2026, [company release](https://www.xylem.com/en-us/about-xylem/newsroom/press-releases/xylem-reports-fourth-quarter-and-full-year-2025-results/). Revenue and growth are company-wide reported and organic measures, not industry totals.
 - [4]Veolia, Full-Year 2025 Results, 26 February 2026. https://www.veolia.com/en/our-media/press-releases/full-year-2025-results  Group revenue includes water, waste and energy.
+- [5] UN-Water, [Progress on Wastewater Treatment – 2024 Update](https://www.unwater.org/publications/progress-wastewater-treatment-2024-update), 25 August 2024. Reported country subsets are not global rates.
+- [6] World Bank, [Funding a Water-Secure Future](https://www.worldbank.org/en/topic/water/publication/funding-a-water-secure-future), 7 May 2024. Spending estimates and the access-goal shortfall use different boundaries and are not company sales.
+- [7] European Commission, [Urban wastewater management rules](https://environment.ec.europa.eu/news/new-rules-urban-wastewater-management-set-enter-force-2024-12-20_en), 20 December 2024. Check the directive and national implementation for a particular plant.
+   
 
 Unless attributed, analysis and the numerical utility model are DEX research illustrations. Company examples use different currencies, activities and accounting boundaries. This draft is for review, not investment advice; verify source definitions, current filings and local regulatory facts before publication.
 
