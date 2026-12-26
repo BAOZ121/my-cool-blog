@@ -7,7 +7,7 @@ image: "3840px-La_Crosse_wastewater_treatment_facility-2.jpg"
 imageAlt: "Aerial view of the La Crosse wastewater treatment facility"
 categories: ["Industry Report"]
 tags: ["Water", "Wastewater", "Infrastructure", "Industry Research"]
-draft: true
+draft: false
 toc: true
 ---
 
