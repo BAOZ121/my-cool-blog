@@ -9,7 +9,7 @@ comments: false
 draft: false
 robots: "noindex, nofollow"
 sitemap: {disable: true}
-_build: {list: never, render: always}
+build: {list: never, render: always}
 outputs: [HTML]
 homeFeed: false
 ---
