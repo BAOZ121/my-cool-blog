@@ -14,7 +14,9 @@ outputs: [HTML]
 homeFeed: false
 ---
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-label="Illustration of water flowing through treatment infrastructure" style="display:block;width:100%;height:auto;border-radius:12px"><rect width="1000" height="320" rx="12" fill="#0b273b"/><circle cx="790" cy="80" r="116" fill="#153f55"/><path d="M0 251 C165 203 275 300 440 243 S736 200 1000 245 V320 H0Z" fill="#155b70"/><path d="M0 276 C190 235 295 325 480 269 S800 236 1000 272 V320 H0Z" fill="#21849a"/><path d="M0 296 C210 264 330 336 520 296 S820 267 1000 294" fill="none" stroke="#81d5dd" stroke-width="3" opacity=".7"/><g fill="none" stroke="#b6e3e7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M590 238 V155 H673 V238 M605 155 V130 H658 V155 M691 237 V184 H746 V237 M760 236 V112 H816 V236 M755 112 Q788 76 821 112 M838 236 V169 H905 V236"/><path d="M605 188 H657 M605 207 H657 M777 149 H799 M777 173 H799 M855 190 H888 M855 209 H888"/><path d="M673 211 H691 M746 211 H760 M816 211 H838"/></g><text x="55" y="94" fill="#8ed4dc" font-family="sans-serif" font-size="18" letter-spacing="4">INDUSTRY BRIEF</text><text x="55" y="144" fill="#f1f7f7" font-family="sans-serif" font-size="34" font-weight="600">Essential infrastructure</text><text x="55" y="179" fill="#c7e3e5" font-family="sans-serif" font-size="20">Water  /  Wastewater</text></svg>
+<img src="3840px-La_Crosse_wastewater_treatment_facility-2.jpg" alt="Aerial view of the La Crosse wastewater treatment facility" style="display:block;width:100%;aspect-ratio:1000/320;object-fit:cover;object-position:center;border-radius:12px">
+
+*La Crosse wastewater treatment facility. Photo: [Wikideas1, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:La_Crosse_wastewater_treatment_facility-2.jpg) (CC0 1.0).*
 
 **Industry Brief** | Global | Review draft
 
